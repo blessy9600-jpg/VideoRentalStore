@@ -1,0 +1,9 @@
+Download the MySQL JDBC driver (Connector/J) and copy the .jar file into this folder.
+
+  1. Go to https://dev.mysql.com/downloads/connector/j/
+  2. Choose "Platform Independent" -> download the ZIP
+  3. Extract it and copy  mysql-connector-j-x.x.x.jar  into this lib/ folder
+
+(Or from Maven Central: https://repo1.maven.org/maven2/com/mysql/mysql-connector-j/ )
+
+VS Code picks up every .jar inside lib/ automatically (see .vscode/settings.json).

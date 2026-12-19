@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Run Desktop App (ui.DesktopApp)",
+            "request": "launch",
+            "mainClass": "ui.DesktopApp",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Run Console App (app.Main)",
+            "request": "launch",
+            "mainClass": "app.Main",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
